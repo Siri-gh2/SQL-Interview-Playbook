@@ -33,7 +33,10 @@ SQL-21-Days-Challenge/
 ├── Day-08-Date-Functions/
 ├── Day-09-CTEs/
 ├── Day-10-Joins/
-└── Day-11-HAVING/
+├── Day-11-HAVING/
+├── Day-12-ROWS-BETWEEN/
+├── Day-13-Moving-Average-and-Rolling-Sum/
+└── Day-14-Advanced-ROWS-BETWEEN/
 ```
 
 Each day's folder contains the relevant practice materials:
@@ -64,9 +67,9 @@ Day-XX-Topic/
 | 9 | Common Table Expressions (CTEs) | ✅ Completed |
 | 10 | Joins — LEFT JOIN, CROSS JOIN, FULL OUTER JOIN Concepts | ✅ Completed |
 | 11 | HAVING | ✅ Completed |
-| 12 | ROWS BETWEEN for Range Calculations | ⬜ Planned |
-| 13 | Moving Average and Rolling Sum | ⬜ Planned |
-| 14 | Advanced ROWS BETWEEN | ⬜ Planned |
+| 12 | ROWS BETWEEN for Range Calculations | ✅ Completed |
+| 13 | Moving Average and Rolling Sum | ✅ Completed |
+| 14 | Advanced ROWS BETWEEN | ✅ Completed |
 | 15 | Self Joins | ⬜ Planned |
 | 16 | LIKE and Wildcards | ⬜ Planned |
 | 17 | UNION and UNION ALL | ⬜ Planned |
@@ -103,10 +106,10 @@ By the end of this challenge, the aim is to become more confident in:
 
 ## Progress Summary
 
-- **Days completed:** 11 / 21
-- **Guided questions completed:** 88
+- **Days completed:** 14 / 21
+- **Guided questions completed:** 112
 - **Current focus:** Building independent SQL problem-solving ability
-- **Next topic:** ROWS BETWEEN for Range Calculations
+- **Next topic:** Self Joins
 
 Progress is updated as each day's practice is completed. The challenge emphasizes understanding, independent problem-solving, and consistent practice rather than just counting completed questions.
 
