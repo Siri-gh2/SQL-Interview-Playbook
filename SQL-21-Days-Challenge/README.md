@@ -36,13 +36,15 @@ SQL-21-Days-Challenge/
 ├── Day-11-HAVING/
 ├── Day-12-ROWS-BETWEEN/
 ├── Day-13-Moving-Average-and-Rolling-Sum/
-└── Day-14-Advanced-ROWS-BETWEEN/
+├── Day-14-Advanced-ROWS-BETWEEN/
+└── Day-15-Self-Joins/
 ```
 
 Each day's folder contains the relevant practice materials:
 
 ```text
 Day-XX-Topic/
+├── README.md
 ├── concept.md
 ├── schema.sql
 ├── questions.sql
@@ -70,7 +72,7 @@ Day-XX-Topic/
 | 12 | ROWS BETWEEN for Range Calculations | ✅ Completed |
 | 13 | Moving Average and Rolling Sum | ✅ Completed |
 | 14 | Advanced ROWS BETWEEN | ✅ Completed |
-| 15 | Self Joins | ⬜ Planned |
+| 15 | Self Joins | ✅ Completed |
 | 16 | LIKE and Wildcards | ⬜ Planned |
 | 17 | UNION and UNION ALL | ⬜ Planned |
 | 18 | EXISTS, ANY and ALL | ⬜ Planned |
@@ -106,10 +108,10 @@ By the end of this challenge, the aim is to become more confident in:
 
 ## Progress Summary
 
-- **Days completed:** 14 / 21
-- **Guided questions completed:** 112
+- **Days completed:** 15 / 21
+- **Guided questions completed:** 120
 - **Current focus:** Building independent SQL problem-solving ability
-- **Next topic:** Self Joins
+- **Next topic:** LIKE and Wildcards
 
 Progress is updated as each day's practice is completed. The challenge emphasizes understanding, independent problem-solving, and consistent practice rather than just counting completed questions.
 
