@@ -1,28 +1,65 @@
-# SQL 21-Day Challenge
+# SQL 21-Day Challenge — MySQL Practice
 
-A structured 21-day journey to strengthen SQL fundamentals and advanced querying skills through daily hands-on practice using **MySQL**.
+A structured 21-day SQL learning challenge focused on developing practical SQL skills through daily concepts, hands-on exercises, and independent problem-solving.
 
-The goal is to build consistency, improve problem-solving skills, and maintain a practical record of SQL queries, concepts, solutions, and learning progress.
+## 🎯 Objectives
 
-## About the Challenge
+- Strengthen SQL fundamentals and advanced querying skills.
+- Practice writing efficient and readable MySQL queries.
+- Understand subqueries, joins, window functions, and database objects.
+- Improve problem-solving through practical datasets.
+- Build confidence in solving SQL interview questions independently.
 
-- **Duration:** 21 days
+## 🛠️ Tools & Technologies
+
 - **Database:** MySQL
-- **Practice approach:** Topic-wise exercises, one question at a time, followed by review and corrections
-- **Daily target:** Approximately 5–8 questions
-- **Tracking:** Concepts, questions, solutions, and notes are maintained in separate day-wise folders
+- **Practice Environment:** MySQL Workbench
+- **Language:** SQL
+- **Version Control:** Git and GitHub
 
-## Tech / Tools
+## 📊 Challenge Progress
 
-- MySQL
-- MySQL Workbench
-- Git and GitHub
+| Metric | Progress |
+|---|---:|
+| Total duration | 21 Days |
+| Days completed | 18/21 |
+| Guided questions completed | 144/168 |
+| Questions per day | 8 |
+| Current status | In Progress |
 
-## Repository Structure
+## 📚 21-Day Learning Roadmap
+
+| Day | Topic | Status |
+|---|---|---|
+| 01 | WHERE Clause | ✅ Completed |
+| 02 | GROUP BY and Aggregate Functions | ✅ Completed |
+| 03 | CASE WHEN | ✅ Completed |
+| 04 | Nested CASE WHEN | ✅ Completed |
+| 05 | NULL Handling — COALESCE, NULLIF, IFNULL | ✅ Completed |
+| 06 | LEAD() and LAG() | ✅ Completed |
+| 07 | String Functions | ✅ Completed |
+| 08 | Date Functions | ✅ Completed |
+| 09 | Common Table Expressions (CTEs) | ✅ Completed |
+| 10 | SQL Joins | ✅ Completed |
+| 11 | HAVING Clause | ✅ Completed |
+| 12 | ROWS BETWEEN — Range Calculations | ✅ Completed |
+| 13 | Moving Average and Rolling Sum | ✅ Completed |
+| 14 | Advanced ROWS BETWEEN | ✅ Completed |
+| 15 | Self Joins | ✅ Completed |
+| 16 | LIKE and Wildcards | ✅ Completed |
+| 17 | UNION and UNION ALL | ✅ Completed |
+| 18 | EXISTS, NOT EXISTS, ANY and ALL | ✅ Completed |
+| 19 | INSERT INTO SELECT and SELECT INTO | ⏳ Upcoming |
+| 20 | Views and Triggers | ⏳ Upcoming |
+| 21 | Stored Procedures | ⏳ Upcoming |
+
+## 📁 Repository Structure
 
 ```text
 SQL-21-Days-Challenge/
+│
 ├── README.md
+│
 ├── Day-01-WHERE/
 ├── Day-02-GROUP-BY/
 ├── Day-03-CASE-WHEN/
@@ -37,88 +74,50 @@ SQL-21-Days-Challenge/
 ├── Day-12-ROWS-BETWEEN/
 ├── Day-13-Moving-Average-and-Rolling-Sum/
 ├── Day-14-Advanced-ROWS-BETWEEN/
-└── Day-15-Self-Joins/
+├── Day-15-Self-Joins/
+├── Day-16-LIKE-and-Wildcards/
+├── Day-17-UNION-and-UNION-ALL/
+└── Day-18-EXISTS-ANY-ALL/
 ```
 
-Each day's folder contains the relevant practice materials:
+### Daily Folder Contents
 
-```text
-Day-XX-Topic/
-├── README.md
-├── concept.md
-├── schema.sql
-├── questions.sql
-├── solutions.sql
-└── notes.md
-```
+Each completed day contains:
 
-*Note: File names may vary slightly between days as the repository evolves.*
+- `concept.md` — topic explanations and syntax.
+- `schema.sql` — database tables and sample data.
+- `questions.sql` — daily practice questions.
+- `solutions.sql` — reference solutions.
+- `notes.md` — key takeaways and common mistakes.
 
-## 21-Day Roadmap
+## 🧠 Learning Approach
 
-| Day | Topic | Status |
-|---:|---|---|
-| 1 | WHERE Clause | ✅ Completed |
-| 2 | GROUP BY and Aggregate Functions | ✅ Completed |
-| 3 | CASE WHEN | ✅ Completed |
-| 4 | Nested CASE WHEN | ✅ Completed |
-| 5 | NULL Handling — COALESCE, NULLIF, IFNULL | ✅ Completed |
-| 6 | LEAD() and LAG() | ✅ Completed |
-| 7 | String Functions | ✅ Completed |
-| 8 | Date Functions | ✅ Completed |
-| 9 | Common Table Expressions (CTEs) | ✅ Completed |
-| 10 | Joins — LEFT JOIN, CROSS JOIN, FULL OUTER JOIN Concepts | ✅ Completed |
-| 11 | HAVING | ✅ Completed |
-| 12 | ROWS BETWEEN for Range Calculations | ✅ Completed |
-| 13 | Moving Average and Rolling Sum | ✅ Completed |
-| 14 | Advanced ROWS BETWEEN | ✅ Completed |
-| 15 | Self Joins | ✅ Completed |
-| 16 | LIKE and Wildcards | ⬜ Planned |
-| 17 | UNION and UNION ALL | ⬜ Planned |
-| 18 | EXISTS, ANY and ALL | ⬜ Planned |
-| 19 | INSERT INTO SELECT / SELECT INTO | ⬜ Planned |
-| 20 | Views and Triggers | ⬜ Planned |
-| 21 | Stored Procedures | ⬜ Planned |
+1. Understand the day's SQL concepts.
+2. Set up the database using the provided schema.
+3. Attempt questions independently.
+4. Review queries and understand mistakes.
+5. Save solutions and revision notes.
+6. Commit and push completed work to GitHub.
 
-## How to Use This Repository
+The focus is on understanding query logic rather than memorizing syntax.
 
-1. Open the folder for the day you want to practise.
-2. Read `concept.md` to understand the topic.
-3. Run `schema.sql` in MySQL to create the required tables and sample data.
-4. Attempt the exercises in `questions.sql` without checking the solutions.
-5. Compare your queries with `solutions.sql`.
-6. Record mistakes, corrections, and important takeaways in `notes.md`.
+## 🚀 Current Focus
 
-**Tip:** Try to solve every question independently before checking the solution. Understanding why a query works is more important than simply completing the question.
+**Day 18 completed — EXISTS, NOT EXISTS, ANY and ALL.**
 
-## Learning Goals
+Topics practiced:
+- EXISTS and NOT EXISTS.
+- Correlated subqueries.
+- ANY and ALL operators.
+- Multiple conditions inside EXISTS.
+- Comparing salaries against subquery results.
 
-By the end of this challenge, the aim is to become more confident in:
+**Next:** Day 19 — INSERT INTO SELECT and SELECT INTO.
 
-- Filtering and sorting records
-- Aggregating and grouping data
-- Writing conditional queries
-- Handling NULL values
-- Working with date and string functions
-- Joining and combining tables
-- Using subqueries and CTEs
-- Applying window functions
-- Creating and using views, triggers, and stored procedures
-- Solving practical SQL problems with clear, readable queries
+## 🎯 Final Goal
 
-## Progress Summary
-
-- **Days completed:** 15 / 21
-- **Guided questions completed:** 120
-- **Current focus:** Building independent SQL problem-solving ability
-- **Next topic:** LIKE and Wildcards
-
-Progress is updated as each day's practice is completed. The challenge emphasizes understanding, independent problem-solving, and consistent practice rather than just counting completed questions.
-
-## Disclaimer
-
-This repository documents an ongoing SQL learning challenge. The queries, solutions, and notes may be refined as concepts are revisited and understanding improves.
+Complete all 21 days with 168 practice questions, strengthen independent SQL problem-solving skills, and build a practical SQL portfolio suitable for technical interviews and entry-level data-related roles.
 
 ---
 
-**Consistency over shortcuts. Practice, review, improve, repeat.**
+*Learning SQL one query at a time.*
