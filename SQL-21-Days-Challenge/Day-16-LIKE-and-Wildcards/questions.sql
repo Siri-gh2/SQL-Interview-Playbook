@@ -1,0 +1,11 @@
+-- Day 16: LIKE and Wildcards. Run schema.sql first.
+
+-- Q1. Find employees whose names start with A. Display name and department.
+-- Q2. Find employees whose names end with a. Display name and email.
+-- Q3. Find names containing 'ri'. Display name, department, and salary.
+-- Q4. Find names containing exactly 4 characters. Display name and email.
+-- Q5. Find names whose second character is r. Display name and department.
+-- Q6. Find email addresses ending with 'gmail.com'. Display name and email.
+-- Q7. Find names starting with A OR ending with i. Display name and department.
+-- Q8. Find names starting with A, with at least 3 characters, in IT.
+--     Display name, department, and salary.
