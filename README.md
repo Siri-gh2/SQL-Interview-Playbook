@@ -22,6 +22,7 @@ more interview-oriented problem-solving patterns.
 
   [`StrataStrach/Easy/`](./StrataStrach/Easy/)           Easy-level StrataScratch SQL
                                                          problems for additional practice.
+                                                         
   ------------------------------------------------------------------------------------------
 
 > Folder and file names are kept as they appear in the repository.
