@@ -1,0 +1,15 @@
+-- Day 20 — Questions. Run schema.sql first.
+
+-- Q1. Create view it_employees: emp_id, emp_name, salary for IT employees.
+-- Q2. Create view high_salary_employees: emp_id, emp_name, department,
+--     salary for employees earning more than 60000.
+-- Q3. Replace it_employees to show IT employees earning more than 55000.
+--     Keep emp_id, emp_name, salary. Use CREATE OR REPLACE VIEW.
+-- Q4. Drop high_salary_employees.
+-- Q5. BEFORE INSERT trigger check_salary: if NEW.salary < 0, set it to 0.
+-- Q6. AFTER UPDATE trigger salary_update_audit: insert emp_id, OLD.salary,
+--     NEW.salary into salary_audit.
+-- Q7. BEFORE DELETE trigger before_employee_delete: insert OLD.emp_id and
+--     OLD.emp_name into deleted_employees.
+-- Q8. BEFORE UPDATE trigger prevent_salary_reduction: if NEW.salary < OLD.salary,
+--     SIGNAL SQLSTATE '45000' with message 'Salary cannot be reduced'.
