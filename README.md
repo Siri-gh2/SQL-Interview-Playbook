@@ -17,7 +17,7 @@ more interview-oriented problem-solving patterns.
   [`Leetcode_SQL_50/`](./Leetcode_SQL_50/)               SQL practice based on the LeetCode
                                                          SQL 50 study plan.
 
-  [`SQL-21-Days-Challenge/`](./SQL-21-Days-Challenge/)   A day-by-day SQL practice challenge
+  [`SQL-36-Days-Challenge/`](./SQL-21-Days-Challenge/)   A day-by-day SQL practice challenge
                                                          for building consistency.
 
   [`StrataStrach/Easy/`](./StrataStrach/Easy/)           Easy-level StrataScratch SQL
